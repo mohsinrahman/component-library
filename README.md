@@ -14,7 +14,7 @@ Develop standardized, self-contained components (e.g., Button, Input, DataTable)
 ## Integrate & Replace
 Gradually replace local, one-off implementations in feature modules (like AddRoomForm, Sidebar, etc.) with their new reusable counterparts from the component library.
 ## Document & Maintain
-Keep a central reference (e.g., Storybook or Markdown guide) with usage examples, prop definitions, and visual previews to ensure consistent implementation and easier onboarding for new developers.
+Keep a central reference (e.g.Markdown guide) with usage examples, prop definitions, and visual previews to ensure consistent implementation and easier onboarding for new developers.
 
 # Identification of Common Patterns:
 ## 1:
