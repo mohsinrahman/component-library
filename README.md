@@ -17,7 +17,7 @@ Gradually replace local, one-off implementations in feature modules (like AddRoo
 Keep a central reference (e.g., Storybook or Markdown guide) with usage examples, prop definitions, and visual previews to ensure consistent implementation and easier onboarding for new developers.
 
 # Identification of Common Patterns:
-## Step 1:
+## 1:
 | Category   | Component             | Reuse As        | Notes                          |
 |------------|-----------------------|------------------|--------------------------------|
 | UI         | `FormInput`           | Input            | Generic input field            |
@@ -29,7 +29,7 @@ Keep a central reference (e.g., Storybook or Markdown guide) with usage examples
 | Feedback   | `Spinner` *(dynamic)* | LoadingSpinner   | Generic loader                 |
 | Export     | `PdfDownloadButton`   | DownloadButton   | With configurable export handler |
 
-## Step 2:
+## 2:
 create a @/components/ui/ folder or even a separate ui-lib/ package with:
 
 ## Library Structure:
@@ -44,7 +44,7 @@ ui-lib/
 ├─ SplitPane.jsx
 └─ index.js
 
-## How to Import:
+## 3: How to Import:
 import { Input, Button, DataTable, SplitPane } from 'ui-lib';
 
 
